@@ -1,0 +1,4 @@
+zig-out/
+.zed/
+.github/
+.zig-cache/
